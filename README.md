@@ -12,12 +12,12 @@ A modern, interactive, project-first developer portfolio built for **Hassan Zahi
 ### Projects & Case Study Showcase
 ![Hassan Zahid Portfolio Projects Preview](./src/assets/images/portfolio_projects_preview_1797193853500.jpg)
 
-### Demo Video Walkthrough
-> **How to embed your own screen recording directly on GitHub:**
-> 1. Record a 15–30 second `.mp4` or `.webm` walkthrough of the live portfolio (showing the 3D robot following your cursor, opening a project's **More Details** modal, and expanding the **Case Study** section).
-> 2. Open `README.md` on GitHub, click **Edit**, and drag-and-drop your `.mp4` file directly into the editor below this line — GitHub automatically hosts the video and renders a native video player.
 
-<!-- Drop your GitHub-hosted portfolio walkthrough .mp4 URL right here -->
+
+https://github.com/user-attachments/assets/a4b8dac9-59bf-4b59-aaa0-66c48f43ced7
+
+
+
 
 ---
 
