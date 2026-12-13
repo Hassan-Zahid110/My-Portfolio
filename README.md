@@ -7,7 +7,7 @@ A modern, interactive, project-first developer portfolio built for **Hassan Zahi
 ## Preview
 
 ### Hero Section (Interactive 3D Spline Robot)
-![Hassan Zahid Portfolio Hero Preview](./src/assets/images/portfolio_hero_preview_1797193852159.jpg)
+![Hassan Zahid Portfolio Hero Preview](./src/assets/images/PortfolioUI.jpg)
 
 ### Projects & Case Study Showcase
 ![Hassan Zahid Portfolio Projects Preview](./src/assets/images/portfolio_projects_preview_1797193853500.jpg)
